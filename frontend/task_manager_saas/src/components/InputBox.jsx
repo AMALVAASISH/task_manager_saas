@@ -1,0 +1,5 @@
+export const InputBox = () => {
+    return <>
+        <input className="border border-black-800 border-2 rounded-lg"></input>
+    </>
+}
