@@ -1,15 +1,23 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import { Signin } from './pages/Signin'
+import { TitlePage } from './components/TitlePage'
+import { Route, Routes} from 'react-router-dom'
+import { Register } from './pages/Register'
+import { BrowserRouter } from 'react-router-dom'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <Signin/>
+      <div className='bg-gradient-to-r from-blue-500 to-purple-600 w-full h-screen'>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element= {<TitlePage/>}></Route>
+          <Route path='/signin' element={<Signin/>}></Route>
+          <Route path='/register' element={<Register/>}></Route>
+        </Routes>
+      </BrowserRouter>
+      </div>
     </>
   )
 }
