@@ -4,6 +4,7 @@ import { TitlePage } from './components/TitlePage'
 import { Route, Routes} from 'react-router-dom'
 import { Register } from './pages/Register'
 import { BrowserRouter } from 'react-router-dom'
+import { DashBoard } from './pages/DashBoard'
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
           <Route path='/' element= {<TitlePage/>}></Route>
           <Route path='/signin' element={<Signin/>}></Route>
           <Route path='/register' element={<Register/>}></Route>
+          <Route path='/dashboard' element={<DashBoard/>}></Route>
         </Routes>
       </BrowserRouter>
       </div>

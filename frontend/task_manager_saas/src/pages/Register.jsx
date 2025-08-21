@@ -6,7 +6,9 @@ import { SubHeading } from "../components/SubHeading"
 export const Register = () => {
     return <div className="flex justify-center">
         <div className="flex flex-col justify-center">
-        <Heading label={"Regsiter"}/>
+        <Heading label={"Register"}/>
+        <SubHeading label ={"Username"}/>
+        <InputBox/>
         <SubHeading label ={"Email"}/>
         <InputBox/>
         <SubHeading label ={"Password"}/>
